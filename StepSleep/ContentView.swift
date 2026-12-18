@@ -8,7 +8,7 @@
 import SwiftUI
 
 struct ContentView: View {
-    @State private var steps = 0
+    @State private var model = StepModel()
     
     var body: some View {
         VStack {
@@ -18,21 +18,21 @@ struct ContentView: View {
             Text("StepSleep")
                 .font(.largeTitle)
                 .bold()
-            Text("Steps Today: \(steps)")
+            Text("Steps Today: \(model.steps) / \(model.goal)")
                 .foregroundStyle(.secondary)
-            if steps >= 1000 {
+            if model.goalReached {
                 Text("Goal reached! 🎉")
             }
             
             Button("Add Step") {
-                steps += 100
+                model.addSteps()
             }
             .buttonStyle(.borderedProminent)
             Button("Reset") {
-                steps = 0
+                model.reset()
             }
             .buttonStyle(.bordered)
-
+            
         }
         .padding()
     }
