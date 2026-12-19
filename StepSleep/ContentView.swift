@@ -33,6 +33,26 @@ struct ContentView: View {
             }
             .buttonStyle(.bordered)
             
+            Text("This Week")
+            ForEach(model.week) { day in
+                HStack {
+                    Text(day.day)
+                    Spacer()
+                    Text(day.steps, format: .number)
+                }
+            }
+            
+            HStack {
+                Text("Week Total")
+                Spacer()
+                Text(model.weekTotal, format: .number)
+            }
+            
+            HStack {
+                Text("Week Average")
+                Spacer()
+                Text(model.weekAverage, format: .number)
+            }
         }
         .padding()
     }

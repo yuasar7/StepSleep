@@ -5,19 +5,44 @@
 //  Created by Riley Yuasa on 12/17/26.
 //
 
-import SwiftUI
+import Foundation
+import Observation
 
 @Observable
 class StepModel {
     var steps = 0
-    let goal = 1000
+    let goal = 8000
+    
+    var week: [DaySteps] = [
+        DaySteps(day: "Mon", steps: 6500),
+        DaySteps(day: "Tue", steps: 8200),
+        DaySteps(day: "Wed", steps: 3000),
+        DaySteps(day: "Thu", steps: 2500),
+        DaySteps(day: "Fri", steps: 7500),
+        DaySteps(day: "Sat", steps: 8500),
+        DaySteps(day: "Sun", steps: 9500)
+    ]
+    
+    var weekTotal: Int {
+        var total = 0
+        for day in week {
+            total += day.steps
+        }
+        return total
+    }
+    
+    var weekAverage: Int {
+        week.isEmpty ? 0 : weekTotal / week.count
+    }
+    
     var goalReached: Bool {
         steps >= goal
     }
     
     func addSteps() {
-        steps += 100
+        steps += 1000
     }
+    
     func reset() {
         steps = 0
     }
