@@ -53,6 +53,11 @@ struct ContentView: View {
                 Spacer()
                 Text(model.weekAverage, format: .number)
             }
+            
+            if let best = model.bestDay {
+                Text("Best day: \(best.day) (\(best.steps))")
+            }
+            
         }
         .padding()
     }

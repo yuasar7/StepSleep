@@ -35,6 +35,19 @@ class StepModel {
         week.isEmpty ? 0 : weekTotal / week.count
     }
     
+    var bestDay: DaySteps? {
+        var best: DaySteps? = nil
+//DaySteps = ("day", steps)
+//best = ("nil", nil) -> empty box
+        for day in week {
+// day = ("Mon", 6500)
+            if best == nil || day.steps > best!.steps {
+                best = day
+            }
+        }
+        return best
+    }
+    
     var goalReached: Bool {
         steps >= goal
     }
