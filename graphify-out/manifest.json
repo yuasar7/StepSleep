@@ -1,0 +1,50 @@
+{
+  "StepSleep/Assets.xcassets/AccentColor.colorset/Contents.json": {
+    "mtime": 1798179280.6323533,
+    "seen": 1798179365.6902235,
+    "ast_hash": "55019f7265dde0a78318b0807f98e847",
+    "semantic_hash": "55019f7265dde0a78318b0807f98e847"
+  },
+  "StepSleep/Assets.xcassets/AppIcon.appiconset/Contents.json": {
+    "mtime": 1798179280.6323533,
+    "seen": 1798179365.6902306,
+    "ast_hash": "cbe75704b2680422c4156009a528e292",
+    "semantic_hash": "cbe75704b2680422c4156009a528e292"
+  },
+  "StepSleep/Assets.xcassets/Contents.json": {
+    "mtime": 1798179280.6323533,
+    "seen": 1798179365.6902342,
+    "ast_hash": "9deb2ada1cc834bbebf8bbad9c8978a1",
+    "semantic_hash": "9deb2ada1cc834bbebf8bbad9c8978a1"
+  },
+  "StepSleep/ContentView.swift": {
+    "mtime": 1798179280.6323533,
+    "seen": 1798179365.6902359,
+    "ast_hash": "46c5399eced0e0f845995dff7a8b9dab",
+    "semantic_hash": "46c5399eced0e0f845995dff7a8b9dab"
+  },
+  "StepSleep/DaySteps.swift": {
+    "mtime": 1798179280.6323533,
+    "seen": 1798179365.6902375,
+    "ast_hash": "354871cd20dff034195f3f86f89176e7",
+    "semantic_hash": "354871cd20dff034195f3f86f89176e7"
+  },
+  "StepSleep/StepModel.swift": {
+    "mtime": 1798179280.6323533,
+    "seen": 1798179365.690239,
+    "ast_hash": "68a341dc3511d13ac1b3108ad7df2b70",
+    "semantic_hash": "68a341dc3511d13ac1b3108ad7df2b70"
+  },
+  "StepSleep/StepSleepApp.swift": {
+    "mtime": 1798179280.6323533,
+    "seen": 1798179365.6902406,
+    "ast_hash": "d17e0770a746c2cacf654b884b0f217f",
+    "semantic_hash": "d17e0770a746c2cacf654b884b0f217f"
+  },
+  "README.md": {
+    "mtime": 1798179280.631739,
+    "seen": 1798179365.6902418,
+    "ast_hash": "44f324ec0ed91f1c0e787355b2492b48",
+    "semantic_hash": "44f324ec0ed91f1c0e787355b2492b48"
+  }
+}
